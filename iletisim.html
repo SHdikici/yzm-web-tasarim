@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>İletişim – Yazılım Mühendisliği</title>
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    /* İletişim sayfasına özel stiller */
+    .iletisim-grid {
+      display: grid;
+      grid-template-columns: 580px 1fr;
+      gap: 40px;
+      margin-top: 40px;
+    }
+
+    .iletisim-kart {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 32px;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .iletisim-satir {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .iletisim-baslik {
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--text-primary);
+    }
+
+    .iletisim-deger {
+      font-size: 15px;
+      color: var(--text-secondary);
+      line-height: 1.5;
+    }
+
+    .iletisim-deger a {
+      color: var(--primary-light);
+    }
+
+    .harita-kutu {
+      border-radius: 12px;
+      overflow: hidden;
+      min-height: 320px;
+      border: 1px solid var(--border);
+    }
+
+    .harita-kutu iframe {
+      width: 100%;
+      height: 100%;
+      min-height: 320px;
+      border: none;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="navbar-logo">
+  <img src="logo.png" alt="Samsun Üniversitesi" height="48" />
+  <span>Yazılım Mühendisliği</span>
+</div>
+    <ul class="navbar-links">
+      <li><a href="yonetim.html">Bölüm Hakkında</a></li>
+      <li><a href="staj.html">Eğitim</a></li>
+      <li><a href="ic-paydaslar.html">MÜDEK</a></li>
+      <li><a href="iletisim.html">İletişim</a></li>
+      <li><a href="akademik-personel.html">Personel</a></li>
+    </ul>
+    <span class="navbar-lang">TR | EN</span>
+  </nav>
+
+  <!-- İçerik -->
+  <div class="page-wrapper">
+    <div class="page-content">
+
+      <p class="breadcrumb">
+        Ana Sayfa <span>›</span> İletişim
+      </p>
+
+      <h1 class="page-title">İletişim</h1>
+      <div class="divider"></div>
+
+      <div class="iletisim-grid">
+
+        <!-- Sol - Bilgi Kartı -->
+        <div class="iletisim-kart">
+
+          <div class="iletisim-satir">
+            <span class="iletisim-baslik">Adres</span>
+            <span class="iletisim-deger">
+              Samsun Üniversitesi Mühendislik Fakültesi<br>
+              Ballıca Kampüsü, İstiklal Mh. Tekel Cd. 55420<br>
+              19 Mayıs, Samsun
+            </span>
+          </div>
+
+          <div class="iletisim-satir">
+            <span class="iletisim-baslik">Telefon</span>
+            <span class="iletisim-deger">+90 (362) 313 0055</span>
+          </div>
+
+          <div class="iletisim-satir">
+            <span class="iletisim-baslik">Faks</span>
+            <span class="iletisim-deger">0 (362) 313 0200</span>
+          </div>
+
+          <div class="iletisim-satir">
+            <span class="iletisim-baslik">E-Posta</span>
+            <span class="iletisim-deger">
+              <a href="mailto:muhendislik@samsun.edu.tr">muhendislik@samsun.edu.tr</a>
+            </span>
+          </div>
+
+          <div class="iletisim-satir">
+            <span class="iletisim-baslik">Web</span>
+            <span class="iletisim-deger">
+              <a href="https://yazilimmuhendisligi.samsun.edu.tr" target="_blank">
+                yazilimmuhendisligi.samsun.edu.tr
+              </a>
+            </span>
+          </div>
+
+        </div>
+
+        <!-- Sağ - Google Maps -->
+        <div class="harita-kutu">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3030.123456789!2d36.3!3d41.25!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x408875b1234567%3A0xabc123!2sSamsun+%C3%9Cniversitesi!5e0!3m2!1str!2str!4v1234567890"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-top">
+      <div class="footer-section">
+        <h4>Adres</h4>
+        <p>Ballıca Kampüsü, İstiklal Mh. Samsun</p>
+      </div>
+      <div class="footer-section">
+        <h4>Hızlı Bağlantılar</h4>
+        <a href="staj.html">Staj</a>
+        <a href="isletmede-mesleki-egitim.html">İşletmede Mesleki Eğitim</a>
+        <a href="iletisim.html">İletişim</a>
+      </div>
+      <div class="footer-section">
+        <h4>İletişim</h4>
+        <a class="footer-email" href="mailto:yazilimmuhendisligi@samsun.edu.tr">
+          yazilimmuhendisligi@samsun.edu.tr
+        </a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      © 2024 Samsun Üniversitesi Yazılım Mühendisliği Bölümü
+    </div>
+  </footer>
+
+</body>
+</html>
